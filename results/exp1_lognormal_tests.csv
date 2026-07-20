@@ -1,0 +1,6 @@
+,mu_F,sigma_F,mu_G,sigma_G,ell,S_F,S_G,sigma_ok,dominates,expected,correct
+0,0.001,0.01,0.0005,0.015,0.5,0.0011,0.000725,True,True,True,True
+1,0.001,0.01,0.0005,0.015,1.0,0.00105,0.0006125,True,True,True,True
+2,0.001,0.01,0.0005,0.015,0.1,0.0015,0.001625,True,False,False,True
+3,0.0003,0.01,0.0005,0.015,0.5,0.00039999999999999996,0.000725,True,False,False,True
+4,0.001,0.02,0.0005,0.015,0.5,0.0014,0.000725,False,False,False,True

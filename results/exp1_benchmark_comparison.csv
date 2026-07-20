@@ -1,0 +1,5 @@
+Pair,mu_F,sigma_F,mu_G,sigma_G,AFSD,ASSD,1+c-ASD,1+ℓ-ASD(ℓ=0.25),Gen-ASD(ℓ=0.25),1+ℓ-ASD(ℓ=0.5),Gen-ASD(ℓ=0.5),1+ℓ-ASD(ℓ=0.75),Gen-ASD(ℓ=0.75),1+ℓ-ASD(ℓ=1.0),Gen-ASD(ℓ=1.0)
+F1/G1,0.001,0.01,0.0005,0.015,False,True,True,True,True,True,True,True,True,True,True
+F2/G2,0.0006,0.02,0.0004,0.025,False,True,True,False,False,False,False,True,True,True,True
+F3/G3 equal-sigma,0.001,0.01,0.0005,0.01,True,True,True,True,True,True,True,True,True,True,True
+F4/G4 equal-score,0.0004,0.015,0.001,0.01,False,False,False,False,False,False,False,False,False,False,False

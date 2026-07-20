@@ -1,0 +1,6 @@
+,Gold,Silver,Brent,Treasury,NASDAQ
+Gold,False,False,False,False,False
+Silver,True,False,True,False,True
+Brent,True,False,False,False,True
+Treasury,True,True,True,False,True
+NASDAQ,True,False,False,False,False

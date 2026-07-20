@@ -1,0 +1,5 @@
+,case,ell,I_min,I_max,numerical_dominates,analytic_dominates,expected,consistent
+0,"F dom G, ell=0.5",0.5,0.0,0.0029861085855430927,True,True,True,True
+1,"F dom G, ell=1.0",1.0,0.0,0.00152057911600436,True,True,True,True
+2,No dom (sigma_F>sigma_G),0.5,-0.005791025068808813,0.0016032033733579833,False,False,False,True
+3,No dom (score_F<score_G),0.5,-0.001890539458738842,0.0007160644731847428,False,False,False,True

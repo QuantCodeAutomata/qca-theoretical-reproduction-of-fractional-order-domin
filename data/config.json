@@ -1,0 +1,64 @@
+{
+  "replication_note": {
+    "data_decisions": [
+      "Gold: GLD ETF (SPDR Gold Shares) as gold proxy via Massive API / Yahoo Finance",
+      "Silver: SLV ETF (iShares Silver Trust) as silver proxy",
+      "Brent: BNO ETF (United States Brent Oil Fund) as Brent crude proxy",
+      "Treasury: TLT ETF (iShares 20+ Year Treasury Bond ETF) as 10Y+ Treasury proxy",
+      "NASDAQ: QQQ ETF (Invesco QQQ Trust / Nasdaq-100) as NASDAQ proxy",
+      "Date range: 2016-01-01 to 2024-12-31 (as available)",
+      "Each asset processed independently; no cross-asset date alignment",
+      "Log-returns computed as r_t = log(R_t / R_{t-1}) from adjacent valid observations",
+      "Sample std dev uses denominator n-1 (unbiased)"
+    ],
+    "known_ambiguities": [
+      "Paper does not specify exact tickers, data vendor, or futures roll method",
+      "We use ETF proxies instead of futures for simplicity and data availability",
+      "ETF proxies may differ slightly from continuous futures series",
+      "Treasury ETF (TLT) reflects 20+ year bonds, not exactly 10-year",
+      "These choices explain any deviations from paper's Table 5/6"
+    ]
+  },
+  "assets": {
+    "Gold": {
+      "ticker": "GLD",
+      "source": "massive_api",
+      "description": "SPDR Gold Shares ETF (gold proxy)",
+      "timespan": "day",
+      "from_date": "2016-01-01",
+      "to_date": "2024-12-31"
+    },
+    "Silver": {
+      "ticker": "SLV",
+      "source": "massive_api",
+      "description": "iShares Silver Trust ETF (silver proxy)",
+      "timespan": "day",
+      "from_date": "2016-01-01",
+      "to_date": "2024-12-31"
+    },
+    "Brent": {
+      "ticker": "BNO",
+      "source": "massive_api",
+      "description": "United States Brent Oil Fund ETF (Brent crude proxy)",
+      "timespan": "day",
+      "from_date": "2016-01-01",
+      "to_date": "2024-12-31"
+    },
+    "Treasury": {
+      "ticker": "TLT",
+      "source": "massive_api",
+      "description": "iShares 20+ Year Treasury Bond ETF (Treasury proxy)",
+      "timespan": "day",
+      "from_date": "2016-01-01",
+      "to_date": "2024-12-31"
+    },
+    "NASDAQ": {
+      "ticker": "QQQ",
+      "source": "massive_api",
+      "description": "Invesco QQQ Trust (NASDAQ-100 proxy)",
+      "timespan": "day",
+      "from_date": "2016-01-01",
+      "to_date": "2024-12-31"
+    }
+  }
+}

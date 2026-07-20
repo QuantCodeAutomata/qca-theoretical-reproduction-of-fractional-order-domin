@@ -1,0 +1,11 @@
+,Asset_i,Asset_j,crossing_ell,in_unit_interval
+0,Gold,Silver,,False
+1,Gold,Brent,0.535927462555066,True
+2,Gold,Treasury,0.9368685798525798,True
+3,Gold,NASDAQ,,False
+4,Silver,Brent,0.1269519760802469,True
+5,Silver,Treasury,0.36648806073211315,True
+6,Silver,NASDAQ,,False
+7,Brent,Treasury,,False
+8,Brent,NASDAQ,0.46662011771561757,True
+9,Treasury,NASDAQ,0.8852734934554973,True
